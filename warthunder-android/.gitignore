@@ -1,0 +1,28 @@
+# Gradle 빌드 캐시 및 결과물
+.gradle/
+build/
+app/build/
+
+# Gradle Wrapper jar (바이너리 — git에 포함하지 않음)
+gradle/wrapper/gradle-wrapper.jar
+
+# APK / AAB 출력물
+*.apk
+*.aab
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+local.properties
+
+# OS
+.DS_Store
+*.DS_Store
+
+# Kotlin
+*.class
+
+# 서명 키 (절대 커밋 금지)
+*.jks
+*.keystore
+keystore.properties

@@ -1,0 +1,10 @@
+# 루트 gitignore
+.DS_Store
+
+# 불필요한 폴더 제외 (백엔드/웹/안드로이드만 포함)
+Android/
+BackEnd/
+Crawler/
+DB/
+FrontEnd/
+docs/

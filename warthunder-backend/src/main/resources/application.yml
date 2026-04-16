@@ -1,0 +1,40 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: warthunder-backend
+
+  # H2 인메모리 DB (개발용)
+  datasource:
+    url: jdbc:h2:mem:warthunderdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  # JPA 설정
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop   # 재시작 시 스키마 재생성 (개발용)
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  # H2 콘솔 (개발 편의용 - http://localhost:8080/h2-console)
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  # JSON 날짜 형식
+  jackson:
+    time-zone: Asia/Seoul
+    date-format: yyyy-MM-dd'T'HH:mm:ss
+
+# 로깅 레벨
+logging:
+  level:
+    com.warthunder: DEBUG
+    org.springframework.web.reactive: WARN

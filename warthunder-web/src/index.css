@@ -1,0 +1,110 @@
+/* ── 워 썬더 다크 테마 글로벌 스타일 ────────────────────────────────── */
+
+:root {
+  --bg-primary:   #0d1117;   /* 메인 배경 */
+  --bg-secondary: #161b22;   /* 카드/패널 배경 */
+  --bg-tertiary:  #21262d;   /* 호버/선택 상태 */
+  --border:       #30363d;   /* 테두리 */
+
+  --gold:         #c8a84b;   /* 워 썬더 골드 강조색 */
+  --gold-light:   #e0c46a;   /* 골드 밝은 버전 */
+  --gold-dim:     #8a6f2e;   /* 골드 어두운 버전 */
+
+  --text-primary:   #e6edf3;
+  --text-secondary: #8b949e;
+  --text-muted:     #484f58;
+
+  --red:    #f85149;  /* 위험/오류 */
+  --green:  #3fb950;  /* 성공 */
+  --blue:   #58a6ff;  /* 링크 */
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --transition: 0.15s ease;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR',
+               Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--gold);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+a:hover {
+  color: var(--gold-light);
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: all var(--transition);
+}
+
+input, select {
+  font-family: inherit;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  outline: none;
+  transition: border-color var(--transition);
+}
+
+input:focus, select:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px rgba(200, 168, 75, 0.15);
+}
+
+input::placeholder {
+  color: var(--text-muted);
+}
+
+/* 스크롤바 */
+::-webkit-scrollbar        { width: 6px; }
+::-webkit-scrollbar-track  { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb  { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+/* 공통 유틸 */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.badge-ground      { background: #2d3e1f; color: #7bc96f; border: 1px solid #3a5429; }
+.badge-air         { background: #1a2d4a; color: #58a6ff; border: 1px solid #1f4060; }
+.badge-naval       { background: #1a2d3d; color: #3fbdff; border: 1px solid #1e3d52; }
+.badge-helicopter  { background: #3d2a1a; color: #ffa04a; border: 1px solid #5c3f22; }
